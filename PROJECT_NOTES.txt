@@ -1,0 +1,8 @@
+AI FOR CROP DISEASE DETECTION
+Before submission:
+1. Add your actual Parquet dataset to data/.
+2. Run inspect_dataset.py and identify the real image and label columns.
+3. Train the model using train.py.
+4. Save the real evaluation metrics and screenshots.
+5. Test app.py with leaf images not used for training.
+6. Include limitations and do not claim unmeasured accuracy.
